@@ -1,0 +1,56 @@
+     The GLM Procedure      
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+VACGRP           2  A B     
+
+Number of Observations Read        24
+Number of Observations Used        24
+
+                            The GLM Procedure                             
+                         Dependent Variable: mo1                          
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1        27.73500     27.73500     72.38    <.0001
+Error                  22         8.43000      0.38318                    
+Corrected Total        23        36.16500                                 
+
+R-Square  Coeff Var  Root MSE   MO1 Mean
+--------  ---------  --------  ---------
+0.766902    5.58932  0.619017  11.075000
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+VACGRP           1     27.73500     27.73500     72.38    <.0001
+
+                      Dependent Variable: mo2                      
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+vacgrp           1        90.87042     90.87042    164.55    <.0001
+Error           22        12.14917      0.55223                    
+
+                      Dependent Variable: mo3                      
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+vacgrp           1       161.72042    161.72042    234.75    <.0001
+Error           22        15.15583      0.68890                    
+
+Sphericity Tests (Mauchly) and Epsilon Adjustments (Greenhouse-Geisser / Huynh-Feldt)
+
+Effect                        Mauchly's W  Pr > ChiSq  G-G Epsilon  H-F Epsilon
+----------------------------  -----------  ----------  -----------  -----------
+Within-Subject Effect: VISIT       0.8766      0.2508       0.8902       0.9631
+
+Multivariate Within-Subject Tests for VISIT
+
+Statistic                   Value
+----------------------  ---------
+Wilks' Lambda            0.030839
+Pillai's Trace           0.969161
+Hotelling-Lawley Trace  31.426168
+Roy's Greatest Root     31.426168
+

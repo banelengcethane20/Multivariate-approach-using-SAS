@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_glm_repeated_measures",
+  "source_file": "SAS START UP2 MULTIVARIATE APPROACH.sas",
+  "source_blob_sha": "97766f1f8317f24abee4078028902cc6eb8e6db0",
+  "source_commit": "e64f3686d071fe3528532217771944e75d2d4e9c",
+  "notes": "PROC GLM repeated-measures MANOVA (CLASS VACGRP; MODEL MO1 MO2 MO3 = VACGRP; REPEATED VISIT PROFILE / PRINTE SUMMARY) with ODS EXCLUDE of the Partialcorr/ErrorSSCP tables. The original script reads a dataset named ARTHR that is not included in the repo, so autoexec.sas creates a small synthetic 24-row repeated-measures dataset (2 groups x 12 subjects x 3 measurements) matching the shape the script expects. One mechanical fix applied: TITLES3 -> TITLE3 (TITLEn is the documented SAS title statement, n=1-10; TITLES3 is not valid SAS syntax anywhere and the script would not run as written)."
+}
